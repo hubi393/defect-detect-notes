@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+envs/
+
+# 数据与模型产物（体积大，不入库）
+datasets/
+data/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.npz
+
+# 实验输出
+runs/
+outputs/
+logs/
+*.log
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
